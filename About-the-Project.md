@@ -47,3 +47,12 @@ This interdisciplinary collaboration combines expertise in digital heritage, adv
 ## Planned design
 
 ![web_demo](https://github.com/user-attachments/assets/bfc6d02c-a742-44ed-bd5e-fc01529bf56c)
+
+## Abbreviations
+
+- **CMS**: Content Management System 
+- **FAIR**: Findable, Accessible, Interoperable, and Reusable
+- **IIF**: Set of open standards for delivering high-quality, attributed digital objects online
+- **LIDO**: Lightweight Information Describing Objects
+- **MSI**: Multispectral Imaging
+- **RTI**: Refelctance Transformation Imaging
