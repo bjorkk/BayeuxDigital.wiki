@@ -1,14 +1,14 @@
 The project is divided into four key Work Packages (WPs), each addressing a critical phase of the initiative.
 
 # 1. Work Package Definitions 
-*** Work Package 1: Heritage Imaging Techniques**
+* **Work Package 1: Heritage Imaging Techniques**
 Objective: Utilise imaging techniques to digitise and preserve the tapestry.
 Tasks:
 MSI: Capture a wide spectrum for in-depth colour analysis.
 RTI: Analyse surface details through light reflections.
 X-Ray Imaging: Examine underlying material structures.
 
-*** Work Package 2: Data Integration and Analysis**
+* **Work Package 2: Data Integration and Analysis**
 Objective: Integrate and analyse imaging data to enhance understanding.
 Tasks:
 Processing Heritage Imaging Data: Clean and process raw imaging data.
@@ -45,7 +45,7 @@ Big size of the merged 3D model.
 Data Integration: Ensuring seamless metadata integration.
 Web Platform Usability: High priority for outreach success.
 
-* Possible Alternatives:
+* **Possible Alternatives:**
 
 Downgrade 3D model or model just 5 scenes per model. 
 Incorporate other metadata standards to enrich LIDO.
