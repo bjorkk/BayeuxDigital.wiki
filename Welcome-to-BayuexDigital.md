@@ -1,1 +1,0 @@
-All relevant information about this project can be found here. 
