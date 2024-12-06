@@ -30,7 +30,7 @@ Persona-Based Testing: Ensure functionality for diverse user needs.
 Museum Integration: Host the application on the museum's servers.
 Deployment: Launch and monitor post-go-live performance.
 
-<h3 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><strong>2. Effort and Risk Assessment</strong></h3>
+# 2. Effort and Risk Assessment
 Work Package | Effort Level | Risks | Mitigation
 -- | -- | -- | --
 WP 1: Heritage Imaging Techniques | High | Equipment malfunction or limitations | Schedule backups; alternative techniques
