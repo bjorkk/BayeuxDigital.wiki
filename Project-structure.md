@@ -45,12 +45,12 @@ WP 4: Outreach and Testing | Medium | Insufficient user feedback | Employ divers
 # 3. Critical Tasks and Alternatives
 * **Critical Tasks:**
 
-Big size of the merged 3D model.
-Data Integration: Ensuring seamless metadata integration.
-Web Platform Usability: High priority for outreach success.
+* Big size of the merged 3D model.
+* Data Integration: Ensuring seamless metadata integration.
+* Web Platform Usability: High priority for outreach success.
 
 * **Possible Alternatives:**
 
-Downgrade 3D model or model just 5 scenes per model. 
-Incorporate other metadata standards to enrich LIDO.
-Deploy a prototype version for early user feedback.
+* Downgrade 3D model or model just 5 scenes per model. 
+* Incorporate other metadata standards to enrich LIDO.
+* Deploy a prototype version for early user feedback.
