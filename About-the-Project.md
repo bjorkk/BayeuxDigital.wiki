@@ -35,7 +35,7 @@ This project investigates how advanced imaging technologies — Multispectral Im
    - Develop interactive web-based tools with Three.js and IIIF for layered image exploration.
 
 4. **Metadata Integration**:
-   - Adopt the LIDO standard to ensure structured, reusable documentation compatible with museum databases.
+   - Adapt the existing metadata to align with the LIDO standard, incorporating Heritage Imaging data and newly available information to ensure structured, reusable documentation compatible with museum databases.
 
 ## Team and Collaboration
 - **Phillip Moser** (Principal Investigator): Oversees project management, budget, and scholarly direction, leveraging expertise in mediaeval history and digital heritage.
