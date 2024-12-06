@@ -2,6 +2,7 @@ The project is divided into four key Work Packages (WPs), each addressing a crit
 
 # 1. Work Package Definitions 
 * **Work Package 1: Heritage Imaging Techniques**
+
 Objective: Utilise imaging techniques to digitise and preserve the tapestry.
 Tasks:
 MSI: Capture a wide spectrum for in-depth colour analysis.
@@ -9,6 +10,7 @@ RTI: Analyse surface details through light reflections.
 X-Ray Imaging: Examine underlying material structures.
 
 * **Work Package 2: Data Integration and Analysis**
+
 Objective: Integrate and analyse imaging data to enhance understanding.
 Tasks:
 Processing Heritage Imaging Data: Clean and process raw imaging data.
@@ -16,14 +18,16 @@ Processing Heritage Imaging Data: Clean and process raw imaging data.
 Metadata Review and Acquisition: Ensure data standards for archiving.
 LIDO Metadata Standard: Align with industry metadata norms.
 
-*** Work Package 3: Web Development**
+* **Work Package 3: Web Development**
+
 Objective: Create an accessible, user-friendly digital platform.
 Tasks:
 Web Platform Design: Follow the museum's branding.
 Interactive Image Viewer: Enable intuitive exploration.
 3D Model Rendering: Offer seamless transitions and visuals.
 
-*** Work Package 4: Outreach and Testing**
+* **Work Package 4: Outreach and Testing**
+
 Objective: Test, refine, and deploy the application.
 Tasks:
 Persona-Based Testing: Ensure functionality for diverse user needs.
@@ -39,7 +43,7 @@ WP 3: Web Application Development | High | Cross-browser compatibility issues | 
 WP 4: Outreach and Testing | Medium | Insufficient user feedback | Employ diverse test personas
 
 # 3. Critical Tasks and Alternatives
-*** Critical Tasks:**
+* **Critical Tasks:**
 
 Big size of the merged 3D model.
 Data Integration: Ensuring seamless metadata integration.
