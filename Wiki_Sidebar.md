@@ -1,6 +1,6 @@
 # Wiki Navigation
 
-- [🏠 Home](Home)
-- [📖 About the Project](About-the-Project)
-- [📚 Bibliography](Bibliography)
-- [📂 Project Structure](Project-Structure)
+- [Home](Home)
+- [About the Project](About-the-Project)
+- [Project Structure](Project-Structure)
+- [Bibliography](Bibliography)
