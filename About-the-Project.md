@@ -55,4 +55,4 @@ This interdisciplinary collaboration combines expertise in digital heritage, adv
 - **IIF**: Set of open standards for delivering high-quality, attributed digital objects online
 - **LIDO**: Lightweight Information Describing Objects
 - **MSI**: Multispectral Imaging
-- **RTI**: Refelctance Transformation Imaging
+- **RTI**: Reflectance Transformation Imaging
