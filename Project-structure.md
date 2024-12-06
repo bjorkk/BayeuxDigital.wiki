@@ -1,6 +1,6 @@
 The project is divided into four key Work Packages (WPs), each addressing a critical phase of the initiative.
 
-# 1. Work Package Definitions (view tree diagram here: tree-diagram-workpackages.md) 
+# 1. Work Package Definitions 
 ## Work Package 1: Heritage Imaging Techniques
 Objective: Utilise imaging techniques to digitise and preserve the tapestry.
 Tasks:
