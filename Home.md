@@ -11,6 +11,7 @@ Here you will find relevant information about this project:
 * [Our Main Objectives](https://github.com/bjorkk/BayeuxDigital/wiki/About-the-Project#main-objectives)
 * [Methods and Tools used](https://github.com/bjorkk/BayeuxDigital/wiki/About-the-Project#methods-and-tools)
 * [Expected Results](https://github.com/bjorkk/BayeuxDigital/wiki/About-the-Project#expected-results) 
+* [Work Packages] (https://github.com/bjorkk/BayeuxDigital/wiki/Project-structure#1-work-package-definitions)
 
 Meet Our Team:
 
